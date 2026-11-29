@@ -449,6 +449,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day426/         Formatando casas decimais #1
     day427/         Se você consegue ler isso...
     day428/         Mágica Enumerável #4 - Verdadeiro para Nenhum?
+    day429/         Noções básicas de expressões regulares - é uma vogal?
  
 ```
 
@@ -905,6 +906,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 426** | Formatando casas decimais #1 | 7 kyu | Solved |
 | **Day 427** | Se você consegue ler isso... | 6 kyu | Solved |
 | **Day 428** | Mágica Enumerável #4 - Verdadeiro para Nenhum? | 8 kyu | Solved |
+| **Day 429** | Noções básicas de expressões regulares - é uma vogal? | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
