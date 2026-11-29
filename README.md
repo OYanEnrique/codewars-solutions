@@ -449,6 +449,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day426/         Formatting decimal places #1
     day427/         If you can read this...
     day428/         Enumerable Magic #4 - True for None?
+    day429/         Regexp Basics - is it a vowel?
 
 ```
 
@@ -905,6 +906,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 426** | Formatting decimal places #1 | 7 kyu | Solved |
 | **Day 427** | If you can read this... | 6 kyu | Solved |
 | **Day 428** | Enumerable Magic #4 - True for None? | 8 kyu | Solved |
+| **Day 429** | Regexp Basics - is it a vowel? | 7 kyu | Solved |
 
 ##  Tech Stacks
 
