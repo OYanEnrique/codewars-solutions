@@ -451,6 +451,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day428/         Enumerable Magic #4 - True for None?
     day429/         Regexp Basics - is it a vowel?
     day430/         How many stairs will Suzuki climb in 20 years?
+    day431/         Interview Question (easy)
 
 ```
 
@@ -909,6 +910,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 428** | Enumerable Magic #4 - True for None? | 8 kyu | Solved |
 | **Day 429** | Regexp Basics - is it a vowel? | 7 kyu | Solved |
 | **Day 430** | How many stairs will Suzuki climb in 20 years? | 8 kyu | Solved |
+| **Day 431** | Interview Question (easy) | 7 kyu | Solved |
 
 ##  Tech Stacks
 
