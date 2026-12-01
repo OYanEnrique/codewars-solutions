@@ -451,6 +451,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day428/         Mágica Enumerável #4 - Verdadeiro para Nenhum?
     day429/         Noções básicas de expressões regulares - é uma vogal?
     day430/         Quantos degraus o Suzuki vai subir em 20 anos?
+    day431/         Pergunta de entrevista (fácil)
  
 ```
 
@@ -909,6 +910,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 428** | Mágica Enumerável #4 - Verdadeiro para Nenhum? | 8 kyu | Solved |
 | **Day 429** | Noções básicas de expressões regulares - é uma vogal? | 7 kyu | Solved |
 | **Day 430** | Quantos degraus o Suzuki vai subir em 20 anos? | 8 kyu | Solved |
+| **Day 431** | Pergunta de entrevista (fácil) | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
