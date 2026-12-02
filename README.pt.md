@@ -452,6 +452,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day429/         Noções básicas de expressões regulares - é uma vogal?
     day430/         Quantos degraus o Suzuki vai subir em 20 anos?
     day431/         Pergunta de entrevista (fácil)
+    day432/         Diversão Simples #352: Fórmula do Reagente
  
 ```
 
@@ -911,6 +912,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 429** | Noções básicas de expressões regulares - é uma vogal? | 7 kyu | Solved |
 | **Day 430** | Quantos degraus o Suzuki vai subir em 20 anos? | 8 kyu | Solved |
 | **Day 431** | Pergunta de entrevista (fácil) | 7 kyu | Solved |
+| **Day 432** | Diversão Simples #352: Fórmula do Reagente | 8 kyu | Solved |
 
 ##  Stack Tecnológica
 
