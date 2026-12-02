@@ -452,6 +452,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day429/         Regexp Basics - is it a vowel?
     day430/         How many stairs will Suzuki climb in 20 years?
     day431/         Interview Question (easy)
+    day432/         Simple Fun #352: Reagent Formula
 
 ```
 
@@ -911,6 +912,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 429** | Regexp Basics - is it a vowel? | 7 kyu | Solved |
 | **Day 430** | How many stairs will Suzuki climb in 20 years? | 8 kyu | Solved |
 | **Day 431** | Interview Question (easy) | 7 kyu | Solved |
+| **Day 432** | Simple Fun #352: Reagent Formula | 8 kyu | Solved |
 
 ##  Tech Stacks
 
