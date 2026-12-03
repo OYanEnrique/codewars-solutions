@@ -453,6 +453,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day430/         Quantos degraus o Suzuki vai subir em 20 anos?
     day431/         Pergunta de entrevista (fácil)
     day432/         Diversão Simples #352: Fórmula do Reagente
+    day433/         Série de problemas de computador #1: Encher o Disco Rígido
  
 ```
 
@@ -913,6 +914,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 430** | Quantos degraus o Suzuki vai subir em 20 anos? | 8 kyu | Solved |
 | **Day 431** | Pergunta de entrevista (fácil) | 7 kyu | Solved |
 | **Day 432** | Diversão Simples #352: Fórmula do Reagente | 8 kyu | Solved |
+| **Day 433** | Série de problemas de computador #1: Encher o Disco Rígido | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
