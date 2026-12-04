@@ -454,6 +454,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day431/         Interview Question (easy)
     day432/         Simple Fun #352: Reagent Formula
     day433/         Computer problem series #1: Fill the Hard Disk Drive
+    day434/         Flatten
 
 ```
 
@@ -915,6 +916,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 431** | Interview Question (easy) | 7 kyu | Solved |
 | **Day 432** | Simple Fun #352: Reagent Formula | 8 kyu | Solved |
 | **Day 433** | Computer problem series #1: Fill the Hard Disk Drive | 7 kyu | Solved |
+| **Day 434** | Flatten | 7 kyu | Solved |
 
 ##  Tech Stacks
 
