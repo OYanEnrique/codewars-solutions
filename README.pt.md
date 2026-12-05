@@ -455,6 +455,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day432/         Diversão Simples #352: Fórmula do Reagente
     day433/         Série de problemas de computador #1: Encher o Disco Rígido
     day434/         Achatar
+    day435/         Encontre todas as ocorrências de um elemento em um array
  
 ```
 
@@ -917,6 +918,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 432** | Diversão Simples #352: Fórmula do Reagente | 8 kyu | Solved |
 | **Day 433** | Série de problemas de computador #1: Encher o Disco Rígido | 7 kyu | Solved |
 | **Day 434** | Achatar | 7 kyu | Solved |
+| **Day 435** | Encontre todas as ocorrências de um elemento em um array | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
