@@ -456,6 +456,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day433/         Computer problem series #1: Fill the Hard Disk Drive
     day434/         Flatten
     day435/         Find all occurrences of an element in an array
+    day436/         makeBackronym
 
 ```
 
@@ -919,6 +920,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 433** | Computer problem series #1: Fill the Hard Disk Drive | 7 kyu | Solved |
 | **Day 434** | Flatten | 7 kyu | Solved |
 | **Day 435** | Find all occurrences of an element in an array | 7 kyu | Solved |
+| **Day 436** | makeBackronym | 7 kyu | Solved |
 
 ##  Tech Stacks
 
