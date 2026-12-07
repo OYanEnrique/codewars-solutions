@@ -458,6 +458,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day435/         Find all occurrences of an element in an array
     day436/         makeBackronym
     day437/         Plus - minus - plus - plus - ... - Count
+    day438/         Dictionary from two lists
 
 ```
 
@@ -923,6 +924,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 435** | Find all occurrences of an element in an array | 7 kyu | Solved |
 | **Day 436** | makeBackronym | 7 kyu | Solved |
 | **Day 437** | Plus - minus - plus - plus - ... - Count | 7 kyu | Solved |
+| **Day 438** | Dictionary from two lists | 7 kyu | Solved |
 
 ##  Tech Stacks
 
