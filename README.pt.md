@@ -458,6 +458,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day435/         Encontre todas as ocorrências de um elemento em um array
     day436/         makeBackronym
     day437/         Mais - menos - mais - mais - ... - Contar
+    day438/         Dicionário a partir de duas listas
  
 ```
 
@@ -923,6 +924,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 435** | Encontre todas as ocorrências de um elemento em um array | 7 kyu | Solved |
 | **Day 436** | makeBackronym | 7 kyu | Solved |
 | **Day 437** | Mais - menos - mais - mais - ... - Contar | 7 kyu | Solved |
+| **Day 438** | Dicionário a partir de duas listas | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
