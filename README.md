@@ -457,6 +457,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day434/         Flatten
     day435/         Find all occurrences of an element in an array
     day436/         makeBackronym
+    day437/         Plus - minus - plus - plus - ... - Count
 
 ```
 
@@ -921,6 +922,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 434** | Flatten | 7 kyu | Solved |
 | **Day 435** | Find all occurrences of an element in an array | 7 kyu | Solved |
 | **Day 436** | makeBackronym | 7 kyu | Solved |
+| **Day 437** | Plus - minus - plus - plus - ... - Count | 7 kyu | Solved |
 
 ##  Tech Stacks
 
