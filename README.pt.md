@@ -459,6 +459,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day436/         makeBackronym
     day437/         Mais - menos - mais - mais - ... - Contar
     day438/         Dicionário a partir de duas listas
+    day439/         Some uma lista, mas ignore quaisquer duplicatas
  
 ```
 
@@ -925,6 +926,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 436** | makeBackronym | 7 kyu | Solved |
 | **Day 437** | Mais - menos - mais - mais - ... - Contar | 7 kyu | Solved |
 | **Day 438** | Dicionário a partir de duas listas | 7 kyu | Solved |
+| **Day 439** | Some uma lista, mas ignore quaisquer duplicatas | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
