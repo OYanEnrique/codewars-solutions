@@ -460,6 +460,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day437/         Plus - minus - plus - plus - ... - Count
     day438/         Dictionary from two lists
     day439/         Sum a list but ignore any duplicates
+    day440/         Lucky number
 
 ```
 
@@ -927,6 +928,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 437** | Plus - minus - plus - plus - ... - Count | 7 kyu | Solved |
 | **Day 438** | Dictionary from two lists | 7 kyu | Solved |
 | **Day 439** | Sum a list but ignore any duplicates | 7 kyu | Solved |
+| **Day 440** | Lucky number | 7 kyu | Solved |
 
 ##  Tech Stacks
 
