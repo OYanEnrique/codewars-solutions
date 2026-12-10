@@ -461,6 +461,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day438/         Dicionário a partir de duas listas
     day439/         Some uma lista, mas ignore quaisquer duplicatas
     day440/         Número da sorte
+    day441/         Filtrar Palavras Longas
  
 ```
 
@@ -929,6 +930,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 438** | Dicionário a partir de duas listas | 7 kyu | Solved |
 | **Day 439** | Some uma lista, mas ignore quaisquer duplicatas | 7 kyu | Solved |
 | **Day 440** | Número da sorte | 7 kyu | Solved |
+| **Day 441** | Filtrar Palavras Longas | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
