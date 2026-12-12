@@ -463,6 +463,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day440/         Lucky number
     day441/         Filter Long Words
     day442/         Exclamation marks series #13: Count the number of exclamation marks and question marks, return the product
+    day443/         Sum of all arguments
 
 ```
 
@@ -933,6 +934,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 440** | Lucky number | 7 kyu | Solved |
 | **Day 441** | Filter Long Words | 7 kyu | Solved |
 | **Day 442** | Exclamation marks series #13: Count the number of exclamation marks and question marks, return the product | 7 kyu | Solved |
+| **Day 443** | Sum of all arguments | 7 kyu | Solved |
 ##  Tech Stacks
 
 - **Python 3.8+** - The weapon of choice
