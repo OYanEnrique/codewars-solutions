@@ -463,6 +463,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day440/         Número da sorte
     day441/         Filtrar Palavras Longas
     day442/         Série de pontos de exclamação #13: Conte o número de pontos de exclamação e de interrogação, retorne o produto
+    day443/         Soma de todos os argumentos
  
 ```
 
@@ -933,6 +934,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 440** | Número da sorte | 7 kyu | Solved |
 | **Day 441** | Filtrar Palavras Longas | 7 kyu | Solved |
 | **Day 442** | Série de pontos de exclamação #13: Conte o número de pontos de exclamação e de interrogação, retorne o produto | 7 kyu | Solved |
+| **Day 443** | Soma de todos os argumentos | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
