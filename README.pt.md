@@ -466,6 +466,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day443/         Soma de todos os argumentos
     day444/         Comprimento e dois valores
     day445/         Gerador de Apelidos
+    day446/         Classificação Dupla
  
 ```
 
@@ -939,6 +940,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 443** | Soma de todos os argumentos | 7 kyu | Solved |
 | **Day 444** | Comprimento e dois valores | 7 kyu | Solved |
 | **Day 445** | Gerador de Apelidos | 7 kyu | Solved |
+| **Day 446** | Classificação Dupla | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
