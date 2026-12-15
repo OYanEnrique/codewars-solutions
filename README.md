@@ -466,6 +466,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day443/         Sum of all arguments
     day444/         Length and two values
     day445/         Nickname Generator
+    day446/         Double Sort
 
 ```
 
@@ -939,6 +940,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 443** | Sum of all arguments | 7 kyu | Solved |
 | **Day 444** | Length and two values | 7 kyu | Solved |
 | **Day 445** | Nickname Generator | 7 kyu | Solved |
+| **Day 446** | Double Sort | 7 kyu | Solved |
 
 ##  Tech Stacks
 
