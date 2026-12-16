@@ -467,6 +467,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day444/         Comprimento e dois valores
     day445/         Gerador de Apelidos
     day446/         Classificação Dupla
+    day447/         Par ou Ímpar - Qual é Maior?
  
 ```
 
@@ -941,6 +942,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 444** | Comprimento e dois valores | 7 kyu | Solved |
 | **Day 445** | Gerador de Apelidos | 7 kyu | Solved |
 | **Day 446** | Classificação Dupla | 7 kyu | Solved |
+| **Day 447** | Par ou Ímpar - Qual é Maior? | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
