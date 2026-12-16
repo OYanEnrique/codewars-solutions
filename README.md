@@ -467,6 +467,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day444/         Length and two values
     day445/         Nickname Generator
     day446/         Double Sort
+    day447/         Even or Odd - Which is Greater?
 
 ```
 
@@ -941,6 +942,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 444** | Length and two values | 7 kyu | Solved |
 | **Day 445** | Nickname Generator | 7 kyu | Solved |
 | **Day 446** | Double Sort | 7 kyu | Solved |
+| **Day 447** | Even or Odd - Which is Greater? | 7 kyu | Solved |
 
 ##  Tech Stacks
 
