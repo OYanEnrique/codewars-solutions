@@ -468,6 +468,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day445/         Nickname Generator
     day446/         Double Sort
     day447/         Even or Odd - Which is Greater?
+    day448/         By 3, or not by 3? That is the question . . .
 
 ```
 
@@ -943,6 +944,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 445** | Nickname Generator | 7 kyu | Solved |
 | **Day 446** | Double Sort | 7 kyu | Solved |
 | **Day 447** | Even or Odd - Which is Greater? | 7 kyu | Solved |
+| **Day 448** | By 3, or not by 3? That is the question . . . | 7 kyu | Solved |
 
 ##  Tech Stacks
 
