@@ -470,6 +470,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day447/         Par ou Ímpar - Qual é Maior?
     day448/         Por 3, ou não por 3? Essa é a questão...
     day449/         Arrays máximo-mínimo
+    day450/         Encontro de Programação #12 - Série de Funções de Ordem Superior - Encontrar administradores do GitHub
  
 ```
 
@@ -947,6 +948,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 447** | Par ou Ímpar - Qual é Maior? | 7 kyu | Solved |
 | **Day 448** | Por 3, ou não por 3? Essa é a questão... | 7 kyu | Solved |
 | **Day 449** | Arrays máximo-mínimo | 7 kyu | Solved |
+| **Day 450** | Encontro de Programação #12 - Série de Funções de Ordem Superior - Encontrar administradores do GitHub | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
