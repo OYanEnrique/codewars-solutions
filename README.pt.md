@@ -471,6 +471,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day448/         Por 3, ou não por 3? Essa é a questão...
     day449/         Arrays máximo-mínimo
     day450/         Encontro de Programação #12 - Série de Funções de Ordem Superior - Encontrar administradores do GitHub
+    day451/         Mágica Enumerável #2 - Verdadeiro para Qualquer Um?
  
 ```
 
@@ -949,6 +950,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 448** | Por 3, ou não por 3? Essa é a questão... | 7 kyu | Solved |
 | **Day 449** | Arrays máximo-mínimo | 7 kyu | Solved |
 | **Day 450** | Encontro de Programação #12 - Série de Funções de Ordem Superior - Encontrar administradores do GitHub | 7 kyu | Solved |
+| **Day 451** | Mágica Enumerável #2 - Verdadeiro para Qualquer Um? | 8 kyu | Solved |
 
 ##  Stack Tecnológica
 
