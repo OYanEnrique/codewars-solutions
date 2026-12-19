@@ -470,6 +470,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day447/         Even or Odd - Which is Greater?
     day448/         By 3, or not by 3? That is the question . . .
     day449/         Max-min arrays
+    day450/         Coding Meetup #12 - Higher-Order Functions Series - Find GitHub admins
 
 ```
 
@@ -947,6 +948,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 447** | Even or Odd - Which is Greater? | 7 kyu | Solved |
 | **Day 448** | By 3, or not by 3? That is the question . . . | 7 kyu | Solved |
 | **Day 449** | Max-min arrays | 7 kyu | Solved |
+| **Day 450** | Coding Meetup #12 - Higher-Order Functions Series - Find GitHub admins | 7 kyu | Solved |
 
 ##  Tech Stacks
 
