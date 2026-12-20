@@ -472,6 +472,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day449/         Max-min arrays
     day450/         Coding Meetup #12 - Higher-Order Functions Series - Find GitHub admins
     day451/         Enumerable Magic #2 - True for Any?
+    day452/         Unlucky Days
 
 ```
 
@@ -951,6 +952,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 449** | Max-min arrays | 7 kyu | Solved |
 | **Day 450** | Coding Meetup #12 - Higher-Order Functions Series - Find GitHub admins | 7 kyu | Solved |
 | **Day 451** | Enumerable Magic #2 - True for Any? | 8 kyu | Solved |
+| **Day 452** | Unlucky Days | 7 kyu | Solved |
 
 ##  Tech Stacks
 
