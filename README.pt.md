@@ -472,6 +472,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day449/         Arrays máximo-mínimo
     day450/         Encontro de Programação #12 - Série de Funções de Ordem Superior - Encontrar administradores do GitHub
     day451/         Mágica Enumerável #2 - Verdadeiro para Qualquer Um?
+    day452/         Dias de Azar
  
 ```
 
@@ -951,6 +952,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 449** | Arrays máximo-mínimo | 7 kyu | Solved |
 | **Day 450** | Encontro de Programação #12 - Série de Funções de Ordem Superior - Encontrar administradores do GitHub | 7 kyu | Solved |
 | **Day 451** | Mágica Enumerável #2 - Verdadeiro para Qualquer Um? | 8 kyu | Solved |
+| **Day 452** | Dias de Azar | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
