@@ -474,6 +474,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day451/         Mágica Enumerável #2 - Verdadeiro para Qualquer Um?
     day452/         Dias de Azar
     day453/         Noções básicas de regexp - é uma letra?
+    day454/         Série de pontos de exclamação #17: Coloque os pontos de exclamação e de interrogação na balança - eles estão equilibrados?
  
 ```
 
@@ -955,6 +956,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 451** | Mágica Enumerável #2 - Verdadeiro para Qualquer Um? | 8 kyu | Solved |
 | **Day 452** | Dias de Azar | 7 kyu | Solved |
 | **Day 453** | Noções básicas de regexp - é uma letra? | 7 kyu | Solved |
+| **Day 454** | Série de pontos de exclamação #17: Coloque os pontos de exclamação e de interrogação na balança - eles estão equilibrados? | 6 kyu | Solved |
 
 ##  Stack Tecnológica
 
