@@ -473,6 +473,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day450/         Encontro de Programação #12 - Série de Funções de Ordem Superior - Encontrar administradores do GitHub
     day451/         Mágica Enumerável #2 - Verdadeiro para Qualquer Um?
     day452/         Dias de Azar
+    day453/         Noções básicas de regexp - é uma letra?
  
 ```
 
@@ -953,6 +954,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 450** | Encontro de Programação #12 - Série de Funções de Ordem Superior - Encontrar administradores do GitHub | 7 kyu | Solved |
 | **Day 451** | Mágica Enumerável #2 - Verdadeiro para Qualquer Um? | 8 kyu | Solved |
 | **Day 452** | Dias de Azar | 7 kyu | Solved |
+| **Day 453** | Noções básicas de regexp - é uma letra? | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
