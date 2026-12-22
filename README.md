@@ -473,6 +473,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day450/         Coding Meetup #12 - Higher-Order Functions Series - Find GitHub admins
     day451/         Enumerable Magic #2 - True for Any?
     day452/         Unlucky Days
+    day453/         Regexp Basics - is it a letter?
 
 ```
 
@@ -953,6 +954,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 450** | Coding Meetup #12 - Higher-Order Functions Series - Find GitHub admins | 7 kyu | Solved |
 | **Day 451** | Enumerable Magic #2 - True for Any? | 8 kyu | Solved |
 | **Day 452** | Unlucky Days | 7 kyu | Solved |
+| **Day 453** | Regexp Basics - is it a letter? | 7 kyu | Solved |
 
 ##  Tech Stacks
 
