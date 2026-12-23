@@ -475,6 +475,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day452/         Unlucky Days
     day453/         Regexp Basics - is it a letter?
     day454/         Exclamation marks series #17: Put the exclamation marks and question marks on the balance - are they balanced?
+    day455/         Strong Number (Special Numbers Series #2)
 
 ```
 
@@ -957,6 +958,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 452** | Unlucky Days | 7 kyu | Solved |
 | **Day 453** | Regexp Basics - is it a letter? | 7 kyu | Solved |
 | **Day 454** | Exclamation marks series #17: Put the exclamation marks and question marks on the balance - are they balanced? | 6 kyu | Solved |
+| **Day 455** | Strong Number (Special Numbers Series #2) | 7 kyu | Solved |
 
 ##  Tech Stacks
 
