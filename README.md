@@ -476,6 +476,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day453/         Regexp Basics - is it a letter?
     day454/         Exclamation marks series #17: Put the exclamation marks and question marks on the balance - are they balanced?
     day455/         Strong Number (Special Numbers Series #2)
+    day456/         Is n divisible by (...)?
 
 ```
 
@@ -959,6 +960,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 453** | Regexp Basics - is it a letter? | 7 kyu | Solved |
 | **Day 454** | Exclamation marks series #17: Put the exclamation marks and question marks on the balance - are they balanced? | 6 kyu | Solved |
 | **Day 455** | Strong Number (Special Numbers Series #2) | 7 kyu | Solved |
+| **Day 456** | Is n divisible by (...)? | 7 kyu | Solved |
 
 ##  Tech Stacks
 
