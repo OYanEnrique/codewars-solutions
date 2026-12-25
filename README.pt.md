@@ -477,6 +477,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day454/         Série de pontos de exclamação #17: Coloque os pontos de exclamação e de interrogação na balança - eles estão equilibrados?
     day455/         Número Forte (Série Números Especiais #2)
     day456/         O n é divisível por (...)?
+    day457/         Pares e Ímpares
  
 ```
 
@@ -961,6 +962,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 454** | Série de pontos de exclamação #17: Coloque os pontos de exclamação e de interrogação na balança - eles estão equilibrados? | 6 kyu | Solved |
 | **Day 455** | Número Forte (Série Números Especiais #2) | 7 kyu | Solved |
 | **Day 456** | O n é divisível por (...)? | 7 kyu | Solved |
+| **Day 457** | Pares e Ímpares | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
