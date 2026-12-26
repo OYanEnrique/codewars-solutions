@@ -478,6 +478,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day455/         Strong Number (Special Numbers Series #2)
     day456/         Is n divisible by (...)?
     day457/         Evens and Odds
+    day458/         Reverse the bits in an integer
 
 ```
 
@@ -963,6 +964,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 455** | Strong Number (Special Numbers Series #2) | 7 kyu | Solved |
 | **Day 456** | Is n divisible by (...)? | 7 kyu | Solved |
 | **Day 457** | Evens and Odds | 7 kyu | Solved |
+| **Day 458** | Reverse the bits in an integer | 7 kyu | Solved |
 
 ##  Tech Stacks
 
