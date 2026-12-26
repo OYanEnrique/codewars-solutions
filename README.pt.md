@@ -478,6 +478,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day455/         Número Forte (Série Números Especiais #2)
     day456/         O n é divisível por (...)?
     day457/         Pares e Ímpares
+    day458/         Inverta os bits de um inteiro
  
 ```
 
@@ -963,6 +964,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 455** | Número Forte (Série Números Especiais #2) | 7 kyu | Solved |
 | **Day 456** | O n é divisível por (...)? | 7 kyu | Solved |
 | **Day 457** | Pares e Ímpares | 7 kyu | Solved |
+| **Day 458** | Inverta os bits de um inteiro | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
