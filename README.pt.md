@@ -479,6 +479,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
     day456/         O n é divisível por (...)?
     day457/         Pares e Ímpares
     day458/         Inverta os bits de um inteiro
+    day459/         Encontrar o tamanho da tela
  
 ```
 
@@ -965,6 +966,7 @@ Este repositório é meu **dojo de programação** onde pratico e aperfeiçoo ha
 | **Day 456** | O n é divisível por (...)? | 7 kyu | Solved |
 | **Day 457** | Pares e Ímpares | 7 kyu | Solved |
 | **Day 458** | Inverta os bits de um inteiro | 7 kyu | Solved |
+| **Day 459** | Encontrar o tamanho da tela | 7 kyu | Solved |
 
 ##  Stack Tecnológica
 
