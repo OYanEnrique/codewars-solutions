@@ -480,6 +480,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
     day457/         Evens and Odds
     day458/         Reverse the bits in an integer
     day459/         Find Screen Size
+    day460/         Count consonants
 
 ```
 
@@ -967,6 +968,7 @@ This repository is my **coding dojo** where I practice and perfect Python skills
 | **Day 457** | Evens and Odds | 7 kyu | Solved |
 | **Day 458** | Reverse the bits in an integer | 7 kyu | Solved |
 | **Day 459** | Find Screen Size | 7 kyu | Solved |
+| **Day 460** | Count consonants | 7 kyu | Solved |
 
 ##  Tech Stacks
 
